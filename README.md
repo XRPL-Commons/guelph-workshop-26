@@ -32,8 +32,8 @@ Steps to set up this basic **TypeScript + Node** environment:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/xrpl-commons/lyon1-xrpl-workshop-26.git
-cd lyon1-xrpl-workshop-26
+git clone https://github.com/xrpl-commons/guelph-xrpl-workshop-26.git
+cd guelph-xrpl-workshop-26
 
 # 1-Alt. Open the project in GitHub Codespaces (Code -> Open with Codespaces -> New codespace)
 
